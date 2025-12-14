@@ -1,0 +1,48 @@
+
+/* ============================================
+   TAMBAHAN CSS UNTUK FITUR STOK RENDAH
+   Tambahkan code ini di AKHIR file style.css
+   ============================================ */
+
+/* Alert Warning untuk stok rendah */
+.alert-warning {
+    background: #78350f;
+    color: #fef3c7;
+    border: 1px solid #f59e0b;
+}
+
+.alert-warning strong {
+    color: #fbbf24;
+}
+
+.alert-info {
+    background: #1e3a8a;
+    color: #dbeafe;
+    border: 1px solid #3b82f6;
+}
+
+/* Badge Warning */
+.badge-warning {
+    background: #f59e0b;
+    color: #000;
+    font-weight: 600;
+}
+
+/* Row highlight untuk stok rendah */
+.row-warning {
+    background: #7f1d1d !important;
+}
+
+.row-warning:hover {
+    background: #991b1b !important;
+}
+
+/* Button warning */
+.btn-warning {
+    background: #f59e0b;
+    color: #000;
+}
+
+.btn-warning:hover {
+    background: #d97706;
+}
